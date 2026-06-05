@@ -158,7 +158,7 @@ drive_thru_order_intelligence_engine_v5_1/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/drive-thru-order-intelligence-engine.git
+git clone https://github.com/chooksemmanuel/drive-thru-order-intelligence-engine.git
 cd drive-thru-order-intelligence-engine
 ```
 
@@ -199,26 +199,6 @@ python tests/evaluate.py
 
 ```bash
 python tests/compare_parsers.py
-```
-
-## Screenshots
-
-Add screenshots inside the `screenshots/` folder and reference them here.
-
-Recommended screenshots:
-
-1. Main Streamlit app overview
-2. Typo-tolerant order parsing example
-3. French-English mixed order example
-4. Evaluation metrics section
-
-Example markdown format:
-
-```markdown
-![Main Demo](screenshots/main_demo.png)
-![Typo Example](screenshots/typo_example.png)
-![French-English Example](screenshots/french_english_example.png)
-![Evaluation Metrics](screenshots/evaluation_metrics.png)
 ```
 
 ## Technical Approach
