@@ -1,0 +1,9 @@
+venv/
+.env
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+.DS_Store
+Thumbs.db
+examples/evaluation_results.json
+examples/rule_vs_ai_comparison.json

@@ -1,0 +1,1 @@
+Save your project screenshots in this folder before uploading to GitHub.

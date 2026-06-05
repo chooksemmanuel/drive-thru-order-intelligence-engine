@@ -1,0 +1,10 @@
+{
+  "recommended_inputs": [
+    "2 cheesebutger with smll fries",
+    "Bonjour, je veux un combo poulet \u00e9pic\u00e9 avec frites et un Coke.",
+    "Can I get a dubble cheese burger combo with frys and cok?",
+    "Lemme get two burgers, one with no onions and one regular.",
+    "DoorDash pickup for Sarah."
+  ],
+  "demo_goal": "Show rule-based vs AI/NLP-style parsing of messy drive-thru orders into structured JSON."
+}

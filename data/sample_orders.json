@@ -1,0 +1,118 @@
+[
+  {
+    "id": "T001",
+    "input": "Can I get a medium spicy chicken combo with fries and a Coke, no mayo?",
+    "expected_items": [
+      "CHK_SPICY_SANDWICH"
+    ],
+    "expected_side": "FRIES",
+    "expected_drink": "COKE",
+    "expected_requires_clarification": false,
+    "scenario": "clear English combo",
+    "expected_size": "medium"
+  },
+  {
+    "id": "T002",
+    "input": "2 cheesebutger with smll fries",
+    "expected_items": [
+      "CHEESEBURGER"
+    ],
+    "expected_side": "FRIES",
+    "expected_drink": null,
+    "expected_requires_clarification": true,
+    "scenario": "typos in item and size",
+    "expected_size": "small"
+  },
+  {
+    "id": "T003",
+    "input": "Lemme get two burgers, one with no onions and one regular.",
+    "expected_items": [
+      "BEEF_BURGER"
+    ],
+    "expected_side": null,
+    "expected_drink": null,
+    "expected_requires_clarification": true,
+    "scenario": "quantity and modifier ambiguity",
+    "expected_size": null
+  },
+  {
+    "id": "T004",
+    "input": "I want the spicy chick meal large, Sprite, no pickle.",
+    "expected_items": [
+      "CHK_SPICY_SANDWICH"
+    ],
+    "expected_side": null,
+    "expected_drink": "SPRITE",
+    "expected_requires_clarification": true,
+    "scenario": "alias and incomplete combo",
+    "expected_size": "large"
+  },
+  {
+    "id": "T005",
+    "input": "Bonjour, je veux un combo poulet épicé avec frites et un Coke.",
+    "expected_items": [
+      "CHK_SPICY_SANDWICH"
+    ],
+    "expected_side": "FRIES",
+    "expected_drink": "COKE",
+    "expected_requires_clarification": false,
+    "scenario": "French-English mixed order",
+    "expected_size": null
+  },
+  {
+    "id": "T006",
+    "input": "Actually change that Coke to Sprite and make it no mayo.",
+    "expected_items": [],
+    "expected_side": null,
+    "expected_drink": "SPRITE",
+    "expected_requires_clarification": true,
+    "scenario": "correction without full order context",
+    "expected_size": null
+  },
+  {
+    "id": "T007",
+    "input": "DoorDash pickup for Sarah.",
+    "expected_items": [],
+    "expected_side": null,
+    "expected_drink": null,
+    "expected_requires_clarification": false,
+    "scenario": "delivery pickup mode",
+    "expected_size": null
+  },
+  {
+    "id": "T008",
+    "input": "Can I get a dubble cheese burger combo with frys and cok?",
+    "expected_items": [
+      "DOUBLE_CHEESEBURGER"
+    ],
+    "expected_side": "FRIES",
+    "expected_drink": "COKE",
+    "expected_requires_clarification": false,
+    "scenario": "multiple typos",
+    "expected_size": null
+  },
+  {
+    "id": "T009",
+    "input": "Can you give me two spicy chickens, make one no mayo and the other regular, both with coke?",
+    "expected_items": [
+      "CHK_SPICY_SANDWICH"
+    ],
+    "expected_side": null,
+    "expected_drink": "COKE",
+    "expected_requires_clarification": true,
+    "scenario": "split modifiers across quantity",
+    "expected_size": null
+  },
+  {
+    "id": "T010",
+    "input": "Je veux deux cheeseburgers avec frites and one Sprite.",
+    "expected_items": [
+      "CHEESEBURGER"
+    ],
+    "expected_side": "FRIES",
+    "expected_drink": "SPRITE",
+    "expected_requires_clarification": false,
+    "scenario": "mixed French-English order",
+    "expected_size": null
+  }
+]

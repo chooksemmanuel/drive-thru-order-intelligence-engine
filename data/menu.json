@@ -1,0 +1,258 @@
+{
+  "restaurant": "DemoQSR",
+  "currency": "CAD",
+  "items": [
+    {
+      "id": "DOUBLE_CHEESEBURGER",
+      "name": "Double Cheeseburger",
+      "category": "burger",
+      "aliases": [
+        "double cheeseburger",
+        "double cheese burger",
+        "double burger",
+        "double cheese",
+        "dbl cheeseburger",
+        "dubble cheese burger",
+        "dubble cheeseburger",
+        "dbl cheese burger"
+      ],
+      "can_be_combo": true,
+      "priority": 3
+    },
+    {
+      "id": "CHEESEBURGER",
+      "name": "Cheeseburger",
+      "category": "burger",
+      "aliases": [
+        "cheeseburger",
+        "cheese burger",
+        "cheese burg",
+        "regular cheeseburger"
+      ],
+      "can_be_combo": true,
+      "priority": 2
+    },
+    {
+      "id": "BEEF_BURGER",
+      "name": "Beef Burger",
+      "category": "burger",
+      "aliases": [
+        "burger",
+        "beef burger",
+        "regular burger",
+        "hamburger",
+        "ham burger"
+      ],
+      "can_be_combo": true,
+      "priority": 1
+    },
+    {
+      "id": "CHK_SPICY_SANDWICH",
+      "name": "Spicy Chicken Sandwich",
+      "category": "sandwich",
+      "aliases": [
+        "spicy chicken",
+        "spicy chicken sandwich",
+        "hot chicken sandwich",
+        "spicy chick",
+        "spicy chiken",
+        "spicy chiken sandwich",
+        "chicken spicy",
+        "spicy chicken combo",
+        "combo spicy chicken",
+        "poulet spicy"
+      ],
+      "can_be_combo": true,
+      "priority": 2
+    },
+    {
+      "id": "CHK_CLASSIC_SANDWICH",
+      "name": "Classic Chicken Sandwich",
+      "category": "sandwich",
+      "aliases": [
+        "classic chicken",
+        "chicken sandwich",
+        "regular chicken sandwich",
+        "chiken sandwich",
+        "chicken sandwhich"
+      ],
+      "can_be_combo": true,
+      "priority": 1
+    },
+    {
+      "id": "NUGGETS_6PC",
+      "name": "6-piece Chicken Nuggets",
+      "category": "chicken",
+      "aliases": [
+        "six nuggets",
+        "6 nuggets",
+        "6 piece nuggets",
+        "six piece nuggets",
+        "chicken nuggets",
+        "nuggets"
+      ],
+      "can_be_combo": true,
+      "priority": 1
+    },
+    {
+      "id": "FRIES",
+      "name": "Fries",
+      "category": "side",
+      "aliases": [
+        "fries",
+        "french fries",
+        "chips",
+        "frys",
+        "fires"
+      ],
+      "can_be_combo": false,
+      "priority": 1
+    },
+    {
+      "id": "POUTINE",
+      "name": "Poutine",
+      "category": "side",
+      "aliases": [
+        "poutine"
+      ],
+      "can_be_combo": false,
+      "priority": 1
+    },
+    {
+      "id": "COKE",
+      "name": "Coke",
+      "category": "drink",
+      "aliases": [
+        "coke",
+        "coca cola",
+        "cola",
+        "cok",
+        "cock"
+      ],
+      "can_be_combo": false,
+      "priority": 1
+    },
+    {
+      "id": "SPRITE",
+      "name": "Sprite",
+      "category": "drink",
+      "aliases": [
+        "sprite",
+        "lemon lime",
+        "sprte",
+        "spite"
+      ],
+      "can_be_combo": false,
+      "priority": 1
+    },
+    {
+      "id": "ICED_COFFEE",
+      "name": "Iced Coffee",
+      "category": "drink",
+      "aliases": [
+        "iced coffee",
+        "ice coffee",
+        "iced coffe"
+      ],
+      "can_be_combo": false,
+      "priority": 1
+    },
+    {
+      "id": "COFFEE",
+      "name": "Coffee",
+      "category": "drink",
+      "aliases": [
+        "coffee",
+        "regular coffee",
+        "hot coffee",
+        "cofee"
+      ],
+      "can_be_combo": false,
+      "priority": 1
+    },
+    {
+      "id": "APPLE_PIE",
+      "name": "Apple Pie",
+      "category": "dessert",
+      "aliases": [
+        "apple pie",
+        "pie"
+      ],
+      "can_be_combo": false,
+      "priority": 1
+    },
+    {
+      "id": "COOKIE",
+      "name": "Chocolate Chip Cookie",
+      "category": "dessert",
+      "aliases": [
+        "cookie",
+        "chocolate chip cookie"
+      ],
+      "can_be_combo": false,
+      "priority": 1
+    }
+  ],
+  "sizes": {
+    "small": [
+      "small",
+      "smal",
+      "smll",
+      "sml"
+    ],
+    "medium": [
+      "medium",
+      "med",
+      "mdeium",
+      "midium"
+    ],
+    "large": [
+      "large",
+      "larg",
+      "lge",
+      "big"
+    ]
+  },
+  "modifiers": {
+    "remove": [
+      "no mayo",
+      "no mayonnaise",
+      "no onions",
+      "no onion",
+      "no pickles",
+      "no pickle",
+      "without mayo",
+      "without onions",
+      "without pickles",
+      "sans mayo",
+      "sans oignons"
+    ],
+    "add": [
+      "extra mayo",
+      "extra cheese",
+      "extra pickles",
+      "extra onions",
+      "add cheese",
+      "more cheese"
+    ]
+  },
+  "language_aliases": {
+    "fr": {
+      "frites": "fries",
+      "poulet": "chicken",
+      "epice": "spicy",
+      "épicé": "spicy",
+      "boisson": "drink",
+      "avec": "with",
+      "sans": "no",
+      "deux": "two",
+      "trois": "three",
+      "un": "one",
+      "une": "one",
+      "bonjour": "",
+      "je veux": "i want",
+      "veux": "want",
+      "et": "and"
+    }
+  }
+}
